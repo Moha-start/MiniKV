@@ -1,0 +1,22 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# Compiled object files and libraries
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.lib
+
+# Executables
+*.out
+*.exe
+
+# Tooling / IDE caches
+compile_commands.json
+.cache/
+.vscode/
